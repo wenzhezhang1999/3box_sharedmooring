@@ -1,0 +1,31 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  three_box template (inputs/). @TOKENS@ are filled by prepare.py; $variables come from MyVar.txt
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      fvOptions;
+}
+// Values baked by prepare.py (never #include MyVar.txt here: every top-level dictionary is a source).
+// Limits spurious air velocity above the wave crests; the real flow (waves <= 0.08 m/s, modules
+// <= 0.25 m/s) stays below UMax.
+limitSpuriousU
+{
+    type            velocityDampingConstraint;
+    UMax            0.5;
+    selectionMode   geometric;
+    updateSelection true;
+    selection
+    {
+        aboveCrests
+        {
+            action  use;
+            source  box;
+            min     (-1000 -1000 0.05);
+            max     (1000 1000 1000);
+        }
+    }
+    log             true;
+}

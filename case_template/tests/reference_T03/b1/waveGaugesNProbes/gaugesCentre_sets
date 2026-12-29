@@ -1,0 +1,273 @@
+sets
+(
+    gauge_0
+    {
+        type         face;
+        axis         z;
+        start        (-3.5847947 0 -0.1);
+        end          (-3.5847947 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_1
+    {
+        type         face;
+        axis         z;
+        start        (-3.3375675 0 -0.1);
+        end          (-3.3375675 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_2
+    {
+        type         face;
+        axis         z;
+        start        (-3.0903403 0 -0.1);
+        end          (-3.0903403 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_3
+    {
+        type         face;
+        axis         z;
+        start        (-2.8431131 0 -0.1);
+        end          (-2.8431131 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_4
+    {
+        type         face;
+        axis         z;
+        start        (-2.5958858 0 -0.1);
+        end          (-2.5958858 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_5
+    {
+        type         face;
+        axis         z;
+        start        (-2.3486586 0 -0.1);
+        end          (-2.3486586 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_6
+    {
+        type         face;
+        axis         z;
+        start        (-2.1014314 0 -0.1);
+        end          (-2.1014314 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_7
+    {
+        type         face;
+        axis         z;
+        start        (-1.8542042 0 -0.1);
+        end          (-1.8542042 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_8
+    {
+        type         face;
+        axis         z;
+        start        (-1.6069769 0 -0.1);
+        end          (-1.6069769 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_9
+    {
+        type         face;
+        axis         z;
+        start        (-1.3597497 0 -0.1);
+        end          (-1.3597497 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_10
+    {
+        type         face;
+        axis         z;
+        start        (-1.1125225 0 -0.1);
+        end          (-1.1125225 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_11
+    {
+        type         face;
+        axis         z;
+        start        (-0.86529528 0 -0.1);
+        end          (-0.86529528 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_12
+    {
+        type         face;
+        axis         z;
+        start        (-0.61806806 0 -0.1);
+        end          (-0.61806806 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_13
+    {
+        type         face;
+        axis         z;
+        start        (-0.37084083 0 -0.1);
+        end          (-0.37084083 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_14
+    {
+        type         face;
+        axis         z;
+        start        (-0.12361361 0 -0.1);
+        end          (-0.12361361 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_15
+    {
+        type         face;
+        axis         z;
+        start        (0.12361361 0 -0.1);
+        end          (0.12361361 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_16
+    {
+        type         face;
+        axis         z;
+        start        (0.37084083 0 -0.1);
+        end          (0.37084083 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_17
+    {
+        type         face;
+        axis         z;
+        start        (0.61806806 0 -0.1);
+        end          (0.61806806 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_18
+    {
+        type         face;
+        axis         z;
+        start        (0.86529528 0 -0.1);
+        end          (0.86529528 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_19
+    {
+        type         face;
+        axis         z;
+        start        (1.1125225 0 -0.1);
+        end          (1.1125225 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_20
+    {
+        type         face;
+        axis         z;
+        start        (1.3597497 0 -0.1);
+        end          (1.3597497 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_21
+    {
+        type         face;
+        axis         z;
+        start        (1.6069769 0 -0.1);
+        end          (1.6069769 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_22
+    {
+        type         face;
+        axis         z;
+        start        (1.8542042 0 -0.1);
+        end          (1.8542042 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_23
+    {
+        type         face;
+        axis         z;
+        start        (2.1014314 0 -0.1);
+        end          (2.1014314 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_24
+    {
+        type         face;
+        axis         z;
+        start        (2.3486586 0 -0.1);
+        end          (2.3486586 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_25
+    {
+        type         face;
+        axis         z;
+        start        (2.5958858 0 -0.1);
+        end          (2.5958858 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_26
+    {
+        type         face;
+        axis         z;
+        start        (2.8431131 0 -0.1);
+        end          (2.8431131 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_27
+    {
+        type         face;
+        axis         z;
+        start        (3.0903403 0 -0.1);
+        end          (3.0903403 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_28
+    {
+        type         face;
+        axis         z;
+        start        (3.3375675 0 -0.1);
+        end          (3.3375675 0 0.1);
+        nPoints      100;
+    }
+
+    gauge_29
+    {
+        type         face;
+        axis         z;
+        start        (3.5847947 0 -0.1);
+        end          (3.5847947 0 0.1);
+        nPoints      100;
+    }
+
+);

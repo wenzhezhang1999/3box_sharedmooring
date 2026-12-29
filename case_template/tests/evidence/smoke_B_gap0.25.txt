@@ -1,0 +1,36 @@
+PASS  two solver runs   [log.waveDyMFoam_from_0_1443624, log.waveDyMFoam_from_0.01_1443624]
+PASS  run 1 executable is waveDyMFoam   [/media/beegfs/home/w478/w478842/OpenFOAM/MarTech/user_v2606/platforms/linux64GccDPInt32Opt/bin/waveDyMFoam, 24 ranks]
+PASS  run 1 ended normally
+PASS  run 1 time advances   [14 steps, t = 0.000238095 ... 0.01 s]
+PASS  run 2 executable is waveDyMFoam   [/media/beegfs/home/w478/w478842/OpenFOAM/MarTech/user_v2606/platforms/linux64GccDPInt32Opt/bin/waveDyMFoam, 24 ranks]
+PASS  run 2 ended normally
+PASS  run 2 time advances   [10 steps, t = 0.011 ... 0.02 s]
+PASS  restart continues from t = 0.01
+PASS  end time 0.02 s reached
+PASS  B1 motion recorded, small at rest   [24 rows, max |surge, heave, pitch| 9.0e-09]
+PASS  B1 fluid load close to the weight   [Fz 245.26 N, weight 245.25 N]
+PASS  B2 motion recorded, small at rest   [24 rows, max |surge, heave, pitch| 6.4e-09]
+PASS  B2 fluid load close to the weight   [Fz 245.26 N, weight 245.25 N]
+PASS  B3 motion recorded, small at rest   [24 rows, max |surge, heave, pitch| 9.9e-09]
+PASS  B3 fluid load close to the weight   [Fz 245.25 N, weight 245.25 N]
+PASS  M1 tension recorded   [49.050 N (static 49.050 N)]
+PASS  M2 tension recorded   [49.050 N (static 49.050 N)]
+PASS  M3 tension recorded   [49.050 N (static 49.050 N)]
+PASS  M4 tension recorded   [49.050 N (static 49.050 N)]
+PASS  M5 tension recorded   [49.050 N (static 49.050 N)]
+PASS  M6 tension recorded   [49.050 N (static 49.050 N)]
+PASS  C1 tension recorded   [42.478 N (static 42.479 N)]
+PASS  C2 tension recorded   [42.478 N (static 42.479 N)]
+PASS  C3 tension recorded   [42.478 N (static 42.479 N)]
+PASS  C4 tension recorded   [42.478 N (static 42.479 N)]
+PASS  gaugesCentre recorded in both runs   [2 rows, 30 gauges, last t = 0.02 s]
+PASS  gaugesSide recorded in both runs   [2 rows, 19 gauges, last t = 0.02 s]
+PASS  postprocess/motions_B1.csv is new
+PASS  postprocess/motions_B2.csv is new
+PASS  postprocess/motions_B3.csv is new
+PASS  postprocess/loads_B1.csv is new
+PASS  postprocess/tensions.csv is new
+PASS  postprocess/wave_gaugesCentre.csv is new
+PASS  postprocess/wave_gaugesSide.csv is new
+PASS  postprocess/summary.json is new
+SMOKE TEST: PASS (35 of 35 checks)

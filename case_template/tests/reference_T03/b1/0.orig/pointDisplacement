@@ -1,0 +1,30 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  three_box template (inputs/). @TOKENS@ are filled by prepare.py; $variables come from MyVar.txt
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       pointVectorField;
+    object      pointDisplacement;
+}
+dimensions      [0 1 0 0 0 0 0];
+internalField   uniform (0 0 0);
+boundaryField
+{
+    #includeEtc "caseDicts/setConstraintTypes"
+    ".*"
+    {
+        type            fixedValue;
+        value           uniform (0 0 0);
+    }
+    "surface.*"
+    {
+        type            calculated;
+        value           uniform (0 0 0);
+    }
+    // exact names: the "overset" group entry of setConstraintTypes would beat a regex
+    overset-1 { type zeroGradient; }
+    overset-2 { type zeroGradient; }
+    overset-3 { type zeroGradient; }
+}

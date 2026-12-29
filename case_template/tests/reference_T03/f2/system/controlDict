@@ -1,0 +1,19 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  three_box template (inputs/). @TOKENS@ are filled by prepare.py; $variables come from MyVar.txt
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      controlDict;
+}
+// Module mesh: blockMesh/checkMesh only.
+application     blockMesh;
+startFrom       startTime;
+startTime       0;
+stopAt          endTime;
+endTime         1;
+deltaT          1;
+writeControl    timeStep;
+writeInterval   1;

@@ -1,0 +1,73 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  three_box template (inputs/). @TOKENS@ are filled by prepare.py; $variables come from MyVar.txt
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      fvSchemes;
+}
+#include "../../MyVar.txt"
+
+ddtSchemes
+{
+    default         CrankNicolson 0.9;   // MyVar ddtScheme
+}
+
+gradSchemes
+{
+    default         Gauss linear;                // no limiter on the wave field (limiters damp the crests)
+    grad(U)         cellLimited Gauss linear 1;  // only the velocity gradient used by linearUpwind
+}
+
+divSchemes
+{
+    default         none;
+    div(rhoPhi,U)   Gauss linearUpwind grad(U);
+    div(phi,alpha)  Gauss vanLeer;
+    div(phirb,alpha) Gauss linear;
+    div(((rho*nuEff)*dev2(T(grad(U))))) Gauss linear;
+}
+
+laplacianSchemes
+{
+    default         Gauss linear corrected;   // hex meshes (snappy only splits hexes): orthogonal
+}
+
+interpolationSchemes
+{
+    default         linear;
+}
+
+snGradSchemes
+{
+    default         corrected;
+}
+
+fluxRequired
+{
+    default         no;
+    p_rgh;
+    pcorr;
+    alpha.water;
+}
+
+oversetInterpolation
+{
+    method              trackingInverseDistance;   // OC6 experience: inverseDistance 500^3 voxels -> OOM / slow
+    searchBoxDivisions  ((50 50 50) (50 50 50) (50 50 50) (50 50 50));            // one (nx ny nz) per zone: background, B1, B2, B3
+    holeLayers          $oversetHoleLayers;
+    useLayer            $oversetUseLayer;
+}
+
+oversetInterpolationSuppressed
+{
+    grad(p_rgh);
+    surfaceIntegrate(phiHbyA);
+}
+
+wallDist
+{
+    method          meshWave;   // Poisson gives FPE on overset meshes (OC6 SA-DDES runs)
+}

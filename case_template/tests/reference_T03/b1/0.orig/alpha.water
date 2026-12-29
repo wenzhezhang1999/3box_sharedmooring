@@ -1,0 +1,31 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  three_box template (inputs/). @TOKENS@ are filled by prepare.py; $variables come from MyVar.txt
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    object      alpha.water;
+}
+dimensions      [0 0 0 0 0 0 0];
+internalField   uniform 0;
+boundaryField
+{
+    #includeEtc "caseDicts/setConstraintTypes"
+    "(inlet|outlet|surface.*)"
+    {
+        type            zeroGradient;
+    }
+    atmosphere
+    {
+        type            inletOutlet;
+        inletValue      uniform 0;
+        value           uniform 0;
+    }
+    "overset.*"
+    {
+        type            overset;
+        value           uniform 0;
+    }
+}

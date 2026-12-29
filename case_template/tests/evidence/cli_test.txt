@@ -1,0 +1,23 @@
+2026-12-29 11:25:04  generated from /media/beegfs/home/w478/w478842/OpenFOAM/run/three_box/_verify_tmp/case_template/config/cases/cli_test.cfg
+2026-12-29 11:25:04  job 1443626: sbatch --parsable --partition=debug-amd --ntasks=24 --ntasks-per-node=24 --time=00:29:00 runMesh.sh
+2026-12-29 11:34:59  job 1443648: sbatch --parsable --partition=debug-amd --time=00:20:00 runCase.sh
+2026-12-29 11:39:04  endTime 0.004 (endTime         $runEndTime)
+2026-12-29 11:39:04  job 1443650: sbatch --parsable --partition=debug-amd --time=00:20:00 runCase.sh
+2026-12-29 11:42:39  job 1443653: sbatch --parsable --partition=debug-amd --ntasks=24 --ntasks-per-node=24 --time=00:20:00 runReconstruct.sh 0.003 0.004
+
+MyVar.txt snapshot OK
+decomposePar: 24 ranks, hierarchical (12 1 2) mar 29 dic 2026 11:35:02 CET
+Starting from t = 0 mar 29 dic 2026 11:35:34 CET
+solver exit 0 mar 29 dic 2026 11:38:56 CET
+MyVar.txt snapshot OK
+Starting from t = 0.002 mar 29 dic 2026 11:39:07 CET
+solver exit 0 mar 29 dic 2026 11:42:24 CET
+reconstructing: 0.003 0.004
+ok 0.003
+ok 0.004
+reconstruction finished, exit 0 mar 29 dic 2026 11:43:16 CET
+cli_test                 FINISHED
+    t = 0.004 of 0.004 s, dt 0.00033333333 s, max Co (logged) 0.0068529702, wall 0.1 h in this log
+    log /media/beegfs/home/w478/w478842/OpenFOAM/run/three_box/_verify_tmp/case_template/runs/cli_test/b1/log.waveDyMFoam_from_0.002_1443650
+    complete writes: 0.001 0.002 0.003 0.004
+    postprocess/ from 2026-12-29 11:42:35

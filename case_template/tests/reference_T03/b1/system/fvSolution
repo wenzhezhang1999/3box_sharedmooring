@@ -1,0 +1,93 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  three_box template (inputs/). @TOKENS@ are filled by prepare.py; $variables come from MyVar.txt
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      fvSolution;
+}
+#include "../../MyVar.txt"
+
+solvers
+{
+    "cellDisplacement.*"
+    {
+        solver          PCG;
+        preconditioner  DIC;
+        tolerance       1e-9;
+        relTol          0;
+        maxIter         200;
+    }
+
+    "alpha.water.*"
+    {
+        MULESCorr       yes;
+        nAlphaCorr      2;
+        nAlphaSubCycles $nAlphaSubCycles;   // must be 1 with CrankNicolson
+        cAlpha          1;
+        icAlpha         0;
+        nLimiterIter    10;
+        alphaApplyPrevCorr yes;
+        solver          smoothSolver;
+        smoother        symGaussSeidel;
+        tolerance       1e-10;
+        relTol          0;
+        minIter         1;
+    }
+
+    // No GAMG: with overset in parallel it fails (Unknown GAMGInterface type processorInterface).
+    p_rgh
+    {
+        solver          PBiCGStab;
+        preconditioner  DILU;   // DILU with overset (asymmetric matrix), DIC for the static wave-only mesh
+        tolerance       $pRghTolerance;
+        relTol          $pRghRelTol;
+    }
+
+    p_rghFinal
+    {
+        $p_rgh;
+        tolerance       $pRghFinalTolerance;
+        relTol          0;
+    }
+
+    pcorr
+    {
+        solver          PBiCGStab;
+        preconditioner  DILU;   // DILU with overset (asymmetric matrix), DIC for the static wave-only mesh
+        tolerance       1e-8;
+        relTol          0;
+    }
+
+    pcorrFinal
+    {
+        $pcorr;
+    }
+
+    "(U|UFinal)"
+    {
+        solver          smoothSolver;
+        smoother        symGaussSeidel;
+        tolerance       1e-8;
+        relTol          0;
+    }
+}
+
+PIMPLE
+{
+    momentumPredictor   yes;
+    nOuterCorrectors    1;
+    nCorrectors         3;
+    nNonOrthogonalCorrectors 0;
+    oversetAdjustPhi    true;
+}
+
+relaxationFactors
+{
+    equations
+    {
+        ".*"        1;
+    }
+}

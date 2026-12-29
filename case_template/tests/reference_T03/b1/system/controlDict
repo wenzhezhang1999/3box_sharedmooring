@@ -1,0 +1,41 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  three_box template (inputs/). @TOKENS@ are filled by prepare.py; $variables come from MyVar.txt
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      controlDict;
+}
+#include "../../MyVar.txt"
+
+application     $solverApp;
+libs            $solverLibs;
+
+startFrom       latestTime;     // runCase.sh resubmission continues from the latest complete time
+startTime       0;
+stopAt          endTime;
+endTime         $runEndTime;
+deltaT          $runDeltaT;
+
+writeControl    adjustableRunTime;
+writeInterval   $runWriteInterval;
+purgeWrite      $runPurgeWrite;
+writeFormat     binary;
+writePrecision  8;
+writeCompression off;
+timeFormat      general;
+timePrecision   8;
+runTimeModifiable yes;
+
+adjustTimeStep  yes;
+maxCo           $runMaxCo;        // logged Co is 2x the true one (overset masking): 0.5 = true 0.25
+maxAlphaCo      $runMaxAlphaCo;   // interface Courant number (true value)
+maxDeltaT       $runMaxDeltaT;    // also keeps the explicit connector springs stable
+
+functions
+{
+    #includeIfPresent "../waveGaugesNProbes/gaugesCentre_controlDict"
+    #includeIfPresent "../waveGaugesNProbes/gaugesSide_controlDict"
+}

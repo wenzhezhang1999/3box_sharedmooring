@@ -1,0 +1,61 @@
+PASS  baseline generates
+PASS  37 dictionaries and reports identical to validated case T03
+PASS  all 82 validated parameter values kept
+PASS  runMesh.sh: same OpenFOAM commands in the same order
+PASS  runCase.sh: same OpenFOAM commands in the same order
+PASS  no reference to the original project in the copied template
+PASS  no symbolic links in the template
+PASS  example A generates
+PASS  A changes the wave, the flume mesh and the gauges only
+PASS  A: one input changed, springs unchanged
+PASS  example B generates
+PASS  B changes modules B1/B3 and the springs only
+PASS  B: pretension and stiffness kept, connectors 0.05 m longer
+PASS  per-module and per-spring overrides reach dynamicMeshDict
+PASS  refused: waveheight 0.04;
+PASS  refused: wavePeriod two;
+PASS  refused: wavePeriod -1;
+PASS  refused: wavePeriod 2.0
+PASS  refused: wavePeriod 2.0 waveHeight 0.04;
+PASS  refused: wavePeriod 2; wavePeriod 3;
+PASS  refused: moduleCentresX (0.45 0 -0.45);
+PASS  refused: moduleCentresX (0.6 0 -0.6);
+PASS  refused: moduleCentresX (1.2 0 -1.2);
+PASS  refused: moduleCentresX (-0.7 0 0.7);
+PASS  refused: moduleMass 30;
+PASS  refused: moduleDraft 0.25;
+PASS  refused: moduleCoGz 0.09; moduleSize (0.2 0.5 0.2); moduleMass 10;
+PASS  refused: waveHeight 0.7;
+PASS  refused: waveHeight 0.12;
+PASS  refused: runMaxDeltaT 3e-3;
+PASS  refused: nAlphaSubCycles 2;
+PASS  refused: bodyAccelerationRelaxation 0.8;
+PASS  refused: moduleInertia (0.6 0 0 0.6 0);
+PASS  refused: solverApp overInterDyMFoam;
+PASS  refused: bodyOverrides { B4 { mass 25; } }
+PASS  refused: springOverrides { C1 { length 0.3; } }
+PASS  refused: runWallTime 40h;
+PASS  refused: smokeRanks 96;
+PASS  refused: #include "/etc/passwd"
+PASS  refused: turbulenceSimulationType RAS;
+PASS  existing case is not overwritten
+PASS  existing configuration is not overwritten
+PASS  invalid name refused: "../x"
+PASS  invalid name refused: "/tmp/x"
+PASS  invalid name refused: ".."
+PASS  invalid name refused: "a b"
+PASS  invalid name refused: "-x"
+PASS  invalid name refused: "config"
+PASS  clean previews by default and lists only the named case
+PASS  clean preview refuses ".."
+PASS  clean preview refuses "../config"
+PASS  clean preview refuses "config"
+PASS  clean preview refuses "nothing_here"
+PASS  clean preview refuses a linked case
+PASS  clean preview refuses folders not made by the template
+PASS  clean preview refuses while a job is active
+PASS  edited snapshot is detected
+PASS  submit refuses a case without mesh
+PASS  restart refuses a case that never ran
+
+SELF-TEST: PASS (59 of 59)

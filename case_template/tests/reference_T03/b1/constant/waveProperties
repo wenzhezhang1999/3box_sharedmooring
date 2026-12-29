@@ -1,0 +1,74 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2606                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version	2.0;
+    format	ascii;
+    class	dictionary;
+    object	waveProperties;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+seaLevel            0;
+
+seaLevelAsReference false;
+
+relaxationNames     ( inlet outlet );
+
+initializationName  outlet;
+
+inletCoeffs
+{
+    waveType            stokesSecond;
+    Tsoft               3.6618;
+    depth               1;
+    period              1.8309;
+    direction           ( -1 0 0 );
+    phi                 0;
+    height              0.03;
+    waveNumber          (-1.3672208 0 0);
+    omega               3.4317468;
+    debug               false;
+
+    relaxationZone
+    {
+        relaxationScheme    Spatial;
+        relaxationShape     Rectangular;
+        relaxationWeight    Exponential;
+        exponent            3.5;
+        beachType           Empty;
+        relaxType           INLET;
+        startX              ( 8.1933842 -1.51 0 );
+        endX                ( 3.5977947 1.51 0 );
+        orientation         ( -1 0 0 );
+    }
+}
+
+outletCoeffs
+{
+    waveType            potentialCurrent;
+    U                   ( 0 0 0 );
+    Tsoft               0;
+
+    relaxationZone
+    {
+        relaxationScheme    Spatial;
+        relaxationShape     Rectangular;
+        relaxationWeight    Exponential;
+        exponent            3.5;
+        beachType           Empty;
+        relaxType           OUTLET;
+        startX              ( -3.5977947 -1.51 0 );
+        endX                ( -17.384563 1.51 0 );
+        orientation         ( -1 0 0 );
+    }
+}
+
+
+
+// ************************************************************************* //

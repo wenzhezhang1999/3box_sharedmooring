@@ -1,0 +1,12 @@
+date      2026-12-29 11:16:38   host r4n1.hpc.lan   job 1443592   ranks 24
+OpenFOAM  v2606  /media/beegfs/home/w478/w478842/OpenFOAM/MarTech/OpenFOAM-v2606  (linux64GccDPInt32Opt)
+modules   apps/2021 GCCcore/12.2.0 zlib/1.2.12-GCCcore-12.2.0 binutils/2.39-GCCcore-12.2.0 GCC/12.2.0 numactl/2.0.16-GCCcore-12.2.0 XZ/5.2.7-GCCcore-12.2.0 libxml2/2.10.3-GCCcore-12.2.0 libpciaccess/0.17-GCCcore-12.2.0 hwloc/2.8.0-GCCcore-12.2.0 OpenSSL/1.1 libevent/2.1.12-GCCcore-12.2.0 UCX/1.13.1-GCCcore-12.2.0 libfabric/1.16.1-GCCcore-12.2.0 PMIx/4.2.2-GCCcore-12.2.0 UCC/1.1.0-GCCcore-12.2.0 OpenMPI/4.1.4-GCC-12.2.0 GSL/2.7-GCC-12.2.0
+ea3212cf843f9c78890a50771c10b6a13f7030a1b85778d0816d4526f33cb84b  /media/beegfs/home/w478/w478842/OpenFOAM/MarTech/user_v2606/platforms/linux64GccDPInt32Opt/bin/waveDyMFoam
+fc53d416201050adf090c9f315dd6b5da876c8ba8e5d0b0bd4d6ef64ef19eaca  /media/beegfs/home/w478/w478842/OpenFOAM/MarTech/user_v2606/platforms/linux64GccDPInt32Opt/bin/setWaveField
+c791dea668cac520762432dd0bc9ea5d3ca951c88b82e2821710bc58e7d7bd43  /media/beegfs/home/w478/w478842/OpenFOAM/MarTech/user_v2606/platforms/linux64GccDPInt32Opt/bin/setWaveParameters
+92f92cccf0fb300b78052af5866052808120639ea496d91303070bf5fc730d83  /media/beegfs/home/w478/w478842/OpenFOAM/MarTech/user_v2606/platforms/linux64GccDPInt32Opt/bin/waveGaugesNProbes
+2772a22e2d6a9fa9b9deb6f3cc02d3cc35a958c2d445ac49570602484c6704e6  /media/beegfs/home/w478/w478842/OpenFOAM/MarTech/user_v2606/platforms/linux64GccDPInt32Opt/lib/libwaves2Foam.so
+e14004701a421d84558ed13cd57c822ed4bbc69c3345a637b532d482f53c9258  /media/beegfs/home/w478/w478842/OpenFOAM/MarTech/user_v2606/platforms/linux64GccDPInt32Opt/lib/libmaneuveringLib.so
+543a0fd3f6e3aad1a53f99a7ed9034de4b5140463767a903a0828ffccf903541  /media/beegfs/home/w478/w478842/OpenFOAM/MarTech/user_v2606/platforms/linux64GccDPInt32Opt/lib/libmaneRigidBodyDynamics.so
+6b93868e6202bf2900cac6ddcc18ddffc2695364486df7b8cab21298e18d2903  /media/beegfs/home/w478/w478842/OpenFOAM/MarTech/user_v2606/platforms/linux64GccDPInt32Opt/lib/libmaneRigidBodyMeshMotion.so
+5534c8aea90d256696e2f2225f3f31ab59dad527aa77983ee23bb7bf9a693e0d  /media/beegfs/home/w478/w478842/OpenFOAM/MarTech/user_v2606/platforms/linux64GccDPInt32Opt/lib/libaddedSources.so

@@ -1,0 +1,104 @@
+# A_T2.0
+MyVar.txt snapshot OK
+f1:     cells:            277160 Mesh OK.
+f2:     cells:            277160 Mesh OK.
+f3:     cells:            277160 Mesh OK.
+  nCells: 5781672
+    cells:            8752405
+Mesh OK.
+Mesh and initial fields ready mar 29 dic 2026 11:21:54 CET. Next: ./threebox smoke NAME, then ./threebox submit NAME
+Mesh stats 
+    points:           9032076
+    faces:            26535435
+    internal faces:   26067615
+    cells:            8752405
+    faces per cell:   6.0101252
+    boundary patches: 12
+    point zones:      1
+    face zones:       0
+    cell zones:       4
+Overall number of cells of each type:
+    hexahedra:     8690368
+    prisms:        0
+    wedges:        0
+    pyramids:      0
+    tet wedges:    0
+    tetrahedra:    0
+    polyhedra:     62037
+    Breakdown of polyhedra by number of faces:
+        faces   number of cells
+            6   3487
+            7   42591
+            8   1848
+            9   14111
+Checking topology...
+    Boundary definition OK.
+    Cell to face addressing OK.
+    Point usage OK.
+    Upper triangular ordering OK.
+    Face vertices OK.
+   *Number of regions: 4
+    The mesh has multiple regions which are not connected by any face.
+  <<Writing region information to "constant/cellToRegion"
+  <<Writing region 0 with 7920925 cells to cellSet region0
+  <<Writing region 1 with 277160 cells to cellSet region1
+  <<Writing region 2 with 277160 cells to cellSet region2
+  <<Writing region 3 with 277160 cells to cellSet region3
+Checking patch topology for multiply connected surfaces...
+                   Patch    Faces   Points  Surface topology
+                   inlet     6786     6962  ok (non-closed singly connected)
+                  outlet     6786     6962  ok (non-closed singly connected)
+              sideMinusY    99684   100654  ok (non-closed singly connected)
+               sidePlusY    99684   100654  ok (non-closed singly connected)
+                  bottom    49416    50327  ok (non-closed singly connected)
+              atmosphere    49416    50327  ok (non-closed singly connected)
+               overset-1    34816    34818      ok (closed singly connected)
+                surface1    17200    17202      ok (closed singly connected)
+               overset-2    34816    34818      ok (closed singly connected)
+                surface2    17200    17202      ok (closed singly connected)
+               overset-3    34816    34818      ok (closed singly connected)
+                surface3    17200    17202      ok (closed singly connected)
+                    ".*"   467820   467834      ok (closed singly connected)
+Checking faceZone topology for multiply connected surfaces...
+    No faceZones found.
+Checking basic cellZone addressing...
+                CellZone        Cells       Points       VolumeBoundingBox
+        backgroundCells      7920925      8122356    129.04589 (-19.553805 -1.5 -1) (9.1230594 1.5 0.5)
+         floatingCells1       277160       303240       0.1453 (0.39 -0.35 -0.25) (1.01 0.35 0.2)
+         floatingCells2       277160       303240       0.1453 (-0.31 -0.35 -0.25) (0.31 0.35 0.2)
+         floatingCells3       277160       303240       0.1453 (-1.01 -0.35 -0.25) (-0.39 0.35 0.2)
+Checking basic pointZone addressing...
+               PointZone  PointsBoundingBox
+            frozenPoints       0(1e+150 1e+150 1e+150) (-1e+150 -1e+150 -1e+150)
+Checking geometry...
+Checking geometry...
+    Overall domain bounding box (-19.553805 -1.5 -1) (9.1230594 1.5 0.5)
+    Overall domain bounding box (-19.553805 -1.5 -1) (9.1230594 1.5 0.5)
+    Mesh has 3 geometric (non-empty/wedge) directions (1 1 1)
+    Mesh has 3 geometric (non-empty/wedge) directions (1 1 1)
+    Mesh has 3 solution (non-empty) directions (1 1 1)
+    Mesh has 3 solution (non-empty) directions (1 1 1)
+    Boundary openness (-5.8797678e-16 -1.4399412e-14 -2.7968046e-15) OK.
+    Boundary openness (-5.8797678e-16 -1.4399412e-14 -2.7968046e-15) OK.
+    Max cell openness = 4.278031e-16 OK.
+    Max cell openness = 4.278031e-16 OK.
+    Max aspect ratio = 40.512374 OK.
+    Max aspect ratio = 40.512374 OK.
+    Minimum face area = 2.9612098e-05. Maximum face area = 0.011722196.  Face area magnitudes OK.
+    Minimum face area = 2.9612098e-05. Maximum face area = 0.011722196.  Face area magnitudes OK.
+    Min volume = 2.9612098e-07. Max volume = 0.00068434513.  Total volume = 129.48179.  Cell volumes OK.
+    Min volume = 2.9612098e-07. Max volume = 0.00068434513.  Total volume = 129.48179.  Cell volumes OK.
+    Mesh non-orthogonality Max: 59.334457 average: 1.6819638
+    Mesh non-orthogonality Max: 59.334457 average: 1.6819638
+    Non-orthogonality check OK.
+    Non-orthogonality check OK.
+    Face pyramids OK.
+    Face pyramids OK.
+    Max skewness = 0.52227682 OK.
+    Max skewness = 0.52227682 OK.
+    Coupled point location match (average 0) OK.
+    Coupled point location match (average 0) OK.
+Mesh OK.
+Mesh OK.
+End
+End

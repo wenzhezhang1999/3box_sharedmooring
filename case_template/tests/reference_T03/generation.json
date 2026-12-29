@@ -1,0 +1,28 @@
+{
+  "loadCase": "T03",
+  "wave_only": false,
+  "slice": false,
+  "config_sha256": "fa9bdb5f4f49a7b7c9eb22e3ee9f250066e10edbc1faafbf33ebea66b4aaa536",
+  "inputs_sha256": {
+    "b1/0.orig/zoneID": "fe8707bc1dffd648289a67eab2a96a8b4c69d00cb93ed3221c829037b2c3c24c",
+    "b1/0.orig/p_rgh": "99857d66e50427c1a0dc7cb4e0beb8445afd6fff0852cb35ab4111263d9c5b6b",
+    "b1/0.orig/alpha.water": "cfd93b114db86aaf0fc9fb6f4448892b6ed625c7cee0fdddb100d18d29b06760",
+    "b1/0.orig/pointDisplacement": "ae276fdbc0c9516cae32bbcedbf1a48f77e978cc87c8da806ca907cd8d1ea664",
+    "b1/0.orig/U": "b86607d885fb732568b9e5e6821d701e8591391718ca3f7022aad01972bfc18b",
+    "b1/system/controlDict": "32cffc459949ae64f92da68f60fd2989d807cd4bbbc94da363fd93c1dcdc796b",
+    "b1/system/decomposeParDict.mesh": "70c9d92eab31ae597a8ada1c8108f4895a5e0e5312c9f558176ba004d33804f8",
+    "b1/system/fvOptions": "0594452176f7509d6e309becf0ff5d855e971bf4e5562f30f73882f9b0cf9ded",
+    "b1/system/decomposeParDict": "f81fe36f700006574a8837498c546c73023b98ea67f161d92d984e84a9e53b5d",
+    "b1/system/fvSolution": "6ec9907928a3a6c2e934a8497b2c02ee20e4d74a3e0473eeb0ac424cccae2cb4",
+    "b1/system/fvSchemes": "aaa91df07706de9588c0fc030e91b94ba412cf2f0fabfab6e8a658f18f88fc54",
+    "b1/system/snappyHexMeshDict": "a3b1082fb3d98ea23bff97441de286d98256c72c01ccfa94b5e14835b4b1f91c",
+    "b1/constant/hRef": "354b8bcb1fc5f30b02401e2a8784e7b149dc35f4218718797b60a81cad27b73a",
+    "b1/constant/turbulenceProperties": "01f5b318e58da2162a75050437eefa59cfd06d71e576c811fb5822bb91cdb43e",
+    "b1/constant/transportProperties": "bdfd509bb86716a4d400828d1d41321d1cbb81bb7e5882e0b1b83e8770f88a02",
+    "b1/constant/g": "e13def55da5244a3fa55ce839633bef6fc158fe1a086623c2a03979f139ff42c",
+    "f/system/controlDict": "c6a62703aa35590fa5f6d7579b65fe0a4b4078001e5d839b7624077125556639",
+    "f/system/fvSolution": "75cd48f0fe639c2b7183234f63da48a6e9e6de1d332b71f310d0bcbed25164be",
+    "f/system/fvSchemes": "cba26ab0624a366fd5b66ee0d3e1e6bb2495c3cbfa2d4ab2358fd87ac409bf55"
+  },
+  "prepare_sha256": "1475d84df249976405f0d824399133b803210e89dd27395547efe5d70f5147b8"
+}

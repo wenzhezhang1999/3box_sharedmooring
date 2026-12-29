@@ -1,0 +1,36 @@
+configuration: /media/beegfs/home/w478/w478842/OpenFOAM/run/three_box/_verify_tmp/case_template/config/cases/B_gap0.25.cfg
+
+changed inputs (baseline -> case)
+  moduleCentresX               (0.7 0 -0.7) -> (0.75 0 -0.75)
+
+derived values (computed, * = differs from the baseline)
+    wavelength_m               4.5956
+    kh                         1.3672
+    H_over_L                   0.006528
+    Ursell                     0.63358
+    ramp_s                     3.6618
+    run_periods                21.847
+    steps_per_period_min       1830.9
+    gauge_samples_per_period   183.09
+    generation_zone_x_m        (3.5978 8.1934)
+    absorption_zone_x_m        (-3.5978 -17.385)
+    flume_x_m                  (-17.385 8.1934)
+    dx_wave_m                  0.02
+    dz_free_surface_m          0.002963
+    cells_per_wavelength       229.78
+    estimated_cells_million    7.9178
+    estimated_solver_hours     38.005
+  * centre_distance_m          (0.75 0.75)   (baseline (0.7 0.7))
+  * clear_gap_m                (0.25 0.25)   (baseline (0.2 0.2))
+    displaced_mass_kg          (25 25 25)
+  * spring M1  (1 0.25 0) -> (3.1356 1.483 0)  L 2.4660  L0 2.284347  k 270.02  T0 49.050 N   (baseline (0.95 0.25 0) -> (3.0856 1.483 0)  L 2.4660  L0 2.284347)
+  * spring M2  (1 -0.25 0) -> (3.1356 -1.483 0)  L 2.4660  L0 2.284347  k 270.02  T0 49.050 N   (baseline (0.95 -0.25 0) -> (3.0856 -1.483 0)  L 2.4660  L0 2.284347)
+  * spring M4  (-1 -0.25 0) -> (-3.1356 -1.483 0)  L 2.4660  L0 2.284347  k 270.02  T0 49.050 N   (baseline (-0.95 -0.25 0) -> (-3.0856 -1.483 0)  L 2.4660  L0 2.284347)
+  * spring M5  (-1 0.25 0) -> (-3.1356 1.483 0)  L 2.4660  L0 2.284347  k 270.02  T0 49.050 N   (baseline (-0.95 0.25 0) -> (-3.0856 1.483 0)  L 2.4660  L0 2.284347)
+  * spring C1  (0.5 0.25 0) -> (0.25 0.25 0)  L 0.2500  L0 0.249492  k 83652.5  T0 42.479 N   (baseline (0.45 0.25 0) -> (0.25 0.25 0)  L 0.2000  L0 0.199492)
+  * spring C2  (0.5 -0.25 0) -> (0.25 -0.25 0)  L 0.2500  L0 0.249492  k 83652.5  T0 42.479 N   (baseline (0.45 -0.25 0) -> (0.25 -0.25 0)  L 0.2000  L0 0.199492)
+  * spring C3  (-0.25 -0.25 0) -> (-0.5 -0.25 0)  L 0.2500  L0 0.249492  k 83652.5  T0 42.479 N   (baseline (-0.25 -0.25 0) -> (-0.45 -0.25 0)  L 0.2000  L0 0.199492)
+  * spring C4  (-0.25 0.25 0) -> (-0.5 0.25 0)  L 0.2500  L0 0.249492  k 83652.5  T0 42.479 N   (baseline (-0.25 0.25 0) -> (-0.45 0.25 0)  L 0.2000  L0 0.199492)
+NOTE: connectorStiffness stays 83652.5 N/m. The same rope cut to the new gap would have k = 16730.5/gap = 66922 / 66922 N/m
+
+CHECK OK: B_gap0.25, 0 warning(s)

@@ -1,0 +1,15 @@
+    gaugesCentre
+    {
+        type               surfaceElevation;
+
+        libs ( "libwaves2Foam.so" );
+        writeControl       adjustableRunTime;
+        writeInterval      0.01;
+
+        setFormat          raw;
+        interpolationScheme cellPointFace;
+        fields (alpha.water);
+
+        #includeIfPresent "../waveGaugesNProbes/gaugesCentre_sets";
+
+    }
