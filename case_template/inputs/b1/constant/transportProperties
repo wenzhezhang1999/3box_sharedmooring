@@ -1,0 +1,27 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  three_box template (inputs/). @TOKENS@ are filled by prepare.py; $variables come from MyVar.txt
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      transportProperties;
+}
+phases          (water air);
+
+water
+{
+    transportModel  Newtonian;
+    nu              nu [0 2 -1 0 0 0 0] @NU_W@;
+    rho             rho [1 -3 0 0 0 0 0] @RHO_W@;
+}
+
+air
+{
+    transportModel  Newtonian;
+    nu              nu [0 2 -1 0 0 0 0] @NU_A@;
+    rho             rho [1 -3 0 0 0 0 0] @RHO_A@;
+}
+
+sigma           0;
